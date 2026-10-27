@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{C3F8700B-3686-435B-93A1-9BDC1F814D7C}</ProjectGuid>
+    <ProjectGuid>{CBCFBF25-DF84-C0F2-BA4F-E04132A45D27}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>FixFinder</RootNamespace>
     <AssemblyName>FixFinder</AssemblyName>
