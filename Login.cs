@@ -10,6 +10,10 @@ using System.Windows.Forms;
 using System.IO;
 using System.Security.Cryptography;
 
+
+//#014762
+//#4ba6a9
+//#e97820
 namespace FixFinder
 {
     public partial class Login : Form
@@ -18,30 +22,40 @@ namespace FixFinder
         {
             InitializeComponent();
         }
+
+        private void btnRegister_Click(object sender, EventArgs e)
+        {
+            Registration registration = new Registration();
+            registration.Show();
+        }
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            string email = txtEmail.Text;
+            string email = txtEmail.Text.Trim();
             string password = txtPassword.Text;
             bool found = false;
 
-                foreach (string line in File.ReadAllLines(@"C:\Users\Prasamsha\Desktop\users.csv"))
+            foreach (string line in File.ReadAllLines(@"C:\Users\Prasamsha\Desktop\Studio2\users.csv"))
+            {
+                string[] p = line.Split(',');
+                if (p[0] == email && p[1] == password)
                 {
-                    string[] p = line.Split(',');
-                    if (p[0] == email && p[1] == password)
-                    {
-                        found = true;
-                        break;
-                    }
+                    found = true;
+                    break;
                 }
+            }
 
             if (found)
             {
                 MessageBox.Show("Welcome back!");
+
+                Home home = new Home();
+                home.Show();
             }
             else
             {
                 MessageBox.Show("Wrong email or password.");
             }
         }
+
     }
 }
