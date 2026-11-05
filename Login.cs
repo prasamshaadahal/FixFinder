@@ -34,7 +34,9 @@ namespace FixFinder
             string password = txtPassword.Text;
             bool found = false;
 
-            foreach (string line in File.ReadAllLines(@"C:\Users\Prasamsha\Desktop\Studio2\users.csv"))
+            string path = Path.Combine(Application.StartupPath, "users.csv");
+
+            foreach (string line in File.ReadAllLines(path))
             {
                 string[] p = line.Split(',');
                 if (p[0] == email && p[1] == password)
