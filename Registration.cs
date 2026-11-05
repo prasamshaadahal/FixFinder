@@ -25,7 +25,7 @@ namespace FixFinder
         {
             string[] suburbs = new string[]
            {
-                "Albany", "Avondale", "Beachlands", "Birkenhead", "Blockhouse Bay",
+                "Albany", "Avondale", "Beachlands", "Birkenhead", "Blockhouse Bay",//Hard Coded the Suburbs section intially.
                 "Botany Downs", "Browns Bay", "Chatswood", "Clendon", "Conifer Grove",
                 "Devonport", "Dannemora", "East Tamaki", "Ellerslie", "Epsom",
                 "Flat Bush", "Glen Eden", "Glen Innes", "Glenfield", "Greenlane",
@@ -44,7 +44,7 @@ namespace FixFinder
 
             string[] trades = new string[]
             {
-                "Plumbing", "Electrical", "Gardening", "Painting", "Handyman",
+                "Plumbing", "Electrical", "Gardening", "Painting", "Handyman", //Hard Coded the trades section intially.
                 "Carpentry", "Cleaning", "Roofing", "Tiling", "Locksmith",
                 "Heating & Air Conditioning", "Pest Control"
             };
@@ -285,6 +285,11 @@ namespace FixFinder
         }
 
         private void textBox4_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
         {
 
         }

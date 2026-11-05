@@ -127,7 +127,7 @@
             this.panel2.Controls.Add(this.btnLogin);
             this.panel2.Location = new System.Drawing.Point(226, 63);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(409, 467);
+            this.panel2.Size = new System.Drawing.Size(409, 509);
             this.panel2.TabIndex = 1;
             // 
             // btnCreateAcc
@@ -407,6 +407,7 @@
             this.button2.TabIndex = 3;
             this.button2.Text = "Register";
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // btnLogin
             // 
@@ -423,7 +424,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(892, 543);
+            this.ClientSize = new System.Drawing.Size(914, 644);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Name = "Registration";
