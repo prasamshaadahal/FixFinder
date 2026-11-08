@@ -166,7 +166,7 @@ namespace FixFinder
             }
 
             // ----- Everything is OK: save the account -----
-            SaveAccount(role, fullName, email, phone, cmboSuburb.SelectedItem.ToString(), trade);
+            SaveAccount(role, fullName, email, phone, cmboSuburb.SelectedItem.ToString(), trade, password);
 
             MessageBox.Show("Account created successfully!\nWelcome to FixFinder, " + fullName + ".",
                             "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -215,10 +215,22 @@ namespace FixFinder
             return digits.Length >= 8 && digits.Length <= 12;
         }
 
-        private void SaveAccount(string role, string name, string email, string phone, string suburb, string trade)
+        private void SaveAccount(string role, string name, string email, string phone, string suburb, string trade, string password)
         {
             string filePath = Path.Combine(Application.StartupPath, "users.csv");
-            string line = role + "," + name + "," + email + "," + phone + "," + suburb + "," + trade;
+
+            // If the file does not exist yet, write the column names first
+            if (!File.Exists(filePath))
+            {
+                File.AppendAllText(filePath, "Email,Password" + Environment.NewLine);
+            }
+
+            // Commas would break the columns, so replace them
+            email = email.Replace(",", " ");
+            password = password.Replace(",", ";");
+
+            // Save ONLY the email and password
+            string line = email + "," + password;
             File.AppendAllText(filePath, line + Environment.NewLine);
         }
 
