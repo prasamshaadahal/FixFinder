@@ -61,6 +61,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnLogin = new System.Windows.Forms.Button();
+            this.panel6 = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel2.SuspendLayout();
@@ -71,6 +72,7 @@
             // 
             // panel1
             // 
+            this.panel1.BackColor = System.Drawing.Color.Goldenrod;
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel1.Controls.Add(this.label1);
             this.panel1.Controls.Add(this.pictureBox1);
@@ -82,10 +84,11 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Microsoft YaHei", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(56, 11);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(102, 25);
+            this.label1.Size = new System.Drawing.Size(104, 27);
             this.label1.TabIndex = 1;
             this.label1.Text = "FixFinder";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -123,20 +126,22 @@
             this.panel2.Controls.Add(this.label3);
             this.panel2.Controls.Add(this.label2);
             this.panel2.Controls.Add(this.btnLogin);
-            this.panel2.Location = new System.Drawing.Point(226, 63);
+            this.panel2.Location = new System.Drawing.Point(464, 63);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(409, 509);
             this.panel2.TabIndex = 1;
             // 
             // btnCreateAcc
             // 
-            this.btnCreateAcc.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCreateAcc.BackColor = System.Drawing.Color.DarkCyan;
+            this.btnCreateAcc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCreateAcc.ForeColor = System.Drawing.Color.White;
             this.btnCreateAcc.Location = new System.Drawing.Point(4, 423);
             this.btnCreateAcc.Name = "btnCreateAcc";
             this.btnCreateAcc.Size = new System.Drawing.Size(398, 38);
             this.btnCreateAcc.TabIndex = 18;
-            this.btnCreateAcc.Text = "Create account";
-            this.btnCreateAcc.UseVisualStyleBackColor = true;
+            this.btnCreateAcc.Text = "Create Account";
+            this.btnCreateAcc.UseVisualStyleBackColor = false;
             this.btnCreateAcc.Click += new System.EventHandler(this.btnCreateAcc_Click);
             // 
             // panel5
@@ -403,7 +408,8 @@
             // 
             // btnLogin
             // 
-            this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogin.ForeColor = System.Drawing.Color.DarkCyan;
             this.btnLogin.Location = new System.Drawing.Point(5, 464);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(396, 40);
@@ -412,11 +418,20 @@
             this.btnLogin.UseVisualStyleBackColor = true;
             this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
             // 
+            // panel6
+            // 
+            this.panel6.BackColor = System.Drawing.Color.DarkCyan;
+            this.panel6.Location = new System.Drawing.Point(0, 50);
+            this.panel6.Name = "panel6";
+            this.panel6.Size = new System.Drawing.Size(424, 535);
+            this.panel6.TabIndex = 2;
+            // 
             // Registration
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(914, 584);
+            this.Controls.Add(this.panel6);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Name = "Registration";
@@ -471,5 +486,6 @@
         private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Button btnCreateAcc;
         private System.Windows.Forms.Button btnLogin;
+        private System.Windows.Forms.Panel panel6;
     }
 }
