@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{CBCFBF25-DF84-C0F2-BA4F-E04132A45D27}</ProjectGuid>
+    <ProjectGuid>{C3F8700B-3686-435B-93A1-9BDC1F814D7C}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>FixFinder</RootNamespace>
     <AssemblyName>FixFinder</AssemblyName>
@@ -74,6 +74,7 @@
     </Compile>
     <EmbeddedResource Include="Home.resx">
       <DependentUpon>Home.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
     </EmbeddedResource>
