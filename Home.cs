@@ -1,4 +1,9 @@
-﻿using System;
+﻿//Home.cs
+//Group 2- 404
+//Made by : Rashmika 
+//Last Changed made on 12/11/2026
+
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -106,6 +111,11 @@ namespace FixFinder
                     provider.CardPanel.Visible = false;
                 }
             }
+        }
+
+        private void cmbCategory_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
