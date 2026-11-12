@@ -10,10 +10,6 @@ using System.Windows.Forms;
 using System.IO;
 using System.Security.Cryptography;
 
-
-//#014762
-//#4ba6a9
-//#e97820
 namespace FixFinder
 {
     public partial class Login : Form
@@ -21,6 +17,13 @@ namespace FixFinder
         public Login()
         {
             InitializeComponent();
+            this.Resize += (s, e) => CenterLogin();
+            this.Load += (s, e) => CenterLogin();
+        }
+        private void CenterLogin()
+        {
+            pnlLogin.Left = (ClientSize.Width - pnlLogin.Width) / 2;
+            pnlLogin.Top = (ClientSize.Height - pnlLogin.Height) / 2;
         }
 
         private void btnRegister_Click(object sender, EventArgs e)
@@ -66,10 +69,11 @@ namespace FixFinder
                 }
                 else
                 {
-                    MessageBox.Show("Wrong email or password.");
+                    MessageBox.Show("Invalid login credentials.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 }
             }
 
         }
+
     }
 }
