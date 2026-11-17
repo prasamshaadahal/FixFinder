@@ -84,11 +84,10 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft YaHei", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(56, 11);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(104, 27);
+            this.label1.Size = new System.Drawing.Size(102, 25);
             this.label1.TabIndex = 1;
             this.label1.Text = "FixFinder";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -126,7 +125,7 @@
             this.panel2.Controls.Add(this.label3);
             this.panel2.Controls.Add(this.label2);
             this.panel2.Controls.Add(this.btnLogin);
-            this.panel2.Location = new System.Drawing.Point(464, 63);
+            this.panel2.Location = new System.Drawing.Point(484, 63);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(409, 509);
             this.panel2.TabIndex = 1;
@@ -423,7 +422,7 @@
             this.panel6.BackColor = System.Drawing.Color.DarkCyan;
             this.panel6.Location = new System.Drawing.Point(0, 50);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(424, 535);
+            this.panel6.Size = new System.Drawing.Size(380, 535);
             this.panel6.TabIndex = 2;
             // 
             // Registration
