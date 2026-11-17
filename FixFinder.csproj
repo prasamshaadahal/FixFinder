@@ -88,6 +88,8 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="Registration.resx">
+      <DependentUpon>Registration.cs</DependentUpon>
     <EmbeddedResource Include="ServiceDetails.resx">
       <DependentUpon>ServiceDetails.cs</DependentUpon>
     </EmbeddedResource>
