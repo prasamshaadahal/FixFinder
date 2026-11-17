@@ -113,9 +113,11 @@ namespace FixFinder
             }
         }
 
-        private void cmbCategory_SelectedIndexChanged(object sender, EventArgs e)
+        private void button2_Click(object sender, EventArgs e)
         {
-
+            ServiceDetails serviceDetails = new ServiceDetails();
+            serviceDetails.Show();
+            this.Hide();
         }
     }
 }

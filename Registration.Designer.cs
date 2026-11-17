@@ -90,7 +90,6 @@
             this.label1.Size = new System.Drawing.Size(102, 25);
             this.label1.TabIndex = 1;
             this.label1.Text = "FixFinder";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // pictureBox1
             // 
@@ -154,7 +153,6 @@
             this.panel5.Name = "panel5";
             this.panel5.Size = new System.Drawing.Size(400, 93);
             this.panel5.TabIndex = 10;
-            this.panel5.Paint += new System.Windows.Forms.PaintEventHandler(this.panel5_Paint);
             // 
             // label15
             // 
@@ -195,7 +193,6 @@
             this.label13.Size = new System.Drawing.Size(262, 13);
             this.label13.TabIndex = 10;
             this.label13.Text = "Main Trade * (Requiared for Service provider)";
-            this.label13.Click += new System.EventHandler(this.label13_Click);
             // 
             // label7
             // 
@@ -264,7 +261,6 @@
             this.label9.Size = new System.Drawing.Size(116, 16);
             this.label9.TabIndex = 12;
             this.label9.Text = "Phone number *";
-            this.label9.Click += new System.EventHandler(this.label9_Click);
             // 
             // txtPhone
             // 
@@ -281,7 +277,6 @@
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(196, 31);
             this.txtEmail.TabIndex = 12;
-            this.txtEmail.TextChanged += new System.EventHandler(this.textBox4_TextChanged);
             // 
             // txtConfirmPass
             // 
@@ -306,7 +301,6 @@
             this.txtName.Name = "txtName";
             this.txtName.Size = new System.Drawing.Size(195, 31);
             this.txtName.TabIndex = 9;
-            this.txtName.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // panel4
             // 
@@ -327,7 +321,6 @@
             this.label6.Size = new System.Drawing.Size(176, 26);
             this.label6.TabIndex = 9;
             this.label6.Text = "List services, set hourly or job-based\r\nprices and post available slots.";
-            this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
             // ServiceProvider
             // 
@@ -393,7 +386,6 @@
             this.label3.Size = new System.Drawing.Size(236, 13);
             this.label3.TabIndex = 5;
             this.label3.Text = "Choose your role. All fields marked * are required.";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // label2
             // 

@@ -170,6 +170,9 @@ namespace FixFinder
 
             MessageBox.Show("Account created successfully!\nWelcome to FixFinder, " + fullName + ".",
                             "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            Home home = new Home();
+            home.Show();
+            this.Hide();
 
             ClearForm();
         }
@@ -249,61 +252,12 @@ namespace FixFinder
         }
 
 
-        // Login button at the top (the Login page is not built yet)
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("The Login page will be connected here.", "FixFinder");
+            Login login = new Login();
+            login.Show();
         }
 
 
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label3_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void radioButton1_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label6_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void panel5_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
-        private void label13_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label9_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void textBox4_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void button2_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }
