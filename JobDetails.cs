@@ -23,6 +23,10 @@ namespace FixFinder
             btn_ContinueToBooking.Click += btnContinue_Click;
         }
 
+       /* public JobDetails()
+        {
+        }*/
+
         // When the page opens, fill the controls with any saved data
         private void JobDetails_Load(object sender, EventArgs e)
         {
