@@ -53,19 +53,24 @@ namespace FixFinder
                 return;
             }
 
-            MessageBox.Show("You selected: " + listBox1.Items[0],
-                            "Booking",
-                            MessageBoxButtons.OK,
-                            MessageBoxIcon.Information);
+            // Save the chosen time so JobDetails can tick it automatically
+            JobData.AppointmentTime = listBox1.Items[0].ToString();
 
-            // Open your booking form here later, for example:
-            // BookingForm booking = new BookingForm(listBox1.Items[0].ToString());
-            // booking.Show();
+            JobDetails job = new JobDetails(this);  // "this" = ServiceDetails
+            job.Show();
+            this.Hide();   // hide this page (do not close it, so Back can bring it back)
         }
 
         private void ServiceDetails_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+            JobDetails job = new JobDetails(this);
+            job.Show();
+            this.Hide();
         }
     }
 }
