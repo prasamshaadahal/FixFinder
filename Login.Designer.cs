@@ -57,17 +57,18 @@
             this.pnlLogin.Controls.Add(this.lblEmail);
             this.pnlLogin.Controls.Add(this.txtPassword);
             this.pnlLogin.Controls.Add(this.txtEmail);
-            this.pnlLogin.Location = new System.Drawing.Point(177, 62);
+            this.pnlLogin.Location = new System.Drawing.Point(199, 78);
+            this.pnlLogin.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pnlLogin.Name = "pnlLogin";
-            this.pnlLogin.Size = new System.Drawing.Size(391, 356);
+            this.pnlLogin.Size = new System.Drawing.Size(440, 445);
             this.pnlLogin.TabIndex = 9;
             // 
             // linkForgot
             // 
             this.linkForgot.AutoSize = true;
-            this.linkForgot.Location = new System.Drawing.Point(257, 189);
+            this.linkForgot.Location = new System.Drawing.Point(289, 236);
             this.linkForgot.Name = "linkForgot";
-            this.linkForgot.Size = new System.Drawing.Size(116, 16);
+            this.linkForgot.Size = new System.Drawing.Size(138, 20);
             this.linkForgot.TabIndex = 16;
             this.linkForgot.TabStop = true;
             this.linkForgot.Text = "Forgot Password?";
@@ -77,9 +78,10 @@
             this.btnRegister.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.btnRegister.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.btnRegister.ForeColor = System.Drawing.Color.Teal;
-            this.btnRegister.Location = new System.Drawing.Point(19, 283);
+            this.btnRegister.Location = new System.Drawing.Point(21, 354);
+            this.btnRegister.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(354, 53);
+            this.btnRegister.Size = new System.Drawing.Size(398, 66);
             this.btnRegister.TabIndex = 15;
             this.btnRegister.Text = "REGISTER";
             this.btnRegister.UseVisualStyleBackColor = true;
@@ -89,9 +91,10 @@
             // 
             this.chkRemember.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.chkRemember.AutoSize = true;
-            this.chkRemember.Location = new System.Drawing.Point(22, 188);
+            this.chkRemember.Location = new System.Drawing.Point(25, 235);
+            this.chkRemember.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.chkRemember.Name = "chkRemember";
-            this.chkRemember.Size = new System.Drawing.Size(119, 20);
+            this.chkRemember.Size = new System.Drawing.Size(140, 24);
             this.chkRemember.TabIndex = 14;
             this.chkRemember.Text = "Remember me";
             this.chkRemember.UseVisualStyleBackColor = true;
@@ -101,9 +104,10 @@
             this.btnLogin.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.btnLogin.BackColor = System.Drawing.Color.Teal;
             this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
-            this.btnLogin.Location = new System.Drawing.Point(19, 217);
+            this.btnLogin.Location = new System.Drawing.Point(21, 271);
+            this.btnLogin.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(354, 53);
+            this.btnLogin.Size = new System.Drawing.Size(398, 66);
             this.btnLogin.TabIndex = 13;
             this.btnLogin.Text = "LOGIN";
             this.btnLogin.UseVisualStyleBackColor = false;
@@ -114,9 +118,9 @@
             this.lblPassword.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblPassword.AutoSize = true;
             this.lblPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblPassword.Location = new System.Drawing.Point(18, 96);
+            this.lblPassword.Location = new System.Drawing.Point(20, 120);
             this.lblPassword.Name = "lblPassword";
-            this.lblPassword.Size = new System.Drawing.Size(83, 20);
+            this.lblPassword.Size = new System.Drawing.Size(98, 25);
             this.lblPassword.TabIndex = 12;
             this.lblPassword.Text = "Password";
             // 
@@ -125,9 +129,9 @@
             this.lblEmail.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblEmail.AutoSize = true;
             this.lblEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblEmail.Location = new System.Drawing.Point(18, 30);
+            this.lblEmail.Location = new System.Drawing.Point(20, 38);
             this.lblEmail.Name = "lblEmail";
-            this.lblEmail.Size = new System.Drawing.Size(138, 20);
+            this.lblEmail.Size = new System.Drawing.Size(161, 25);
             this.lblEmail.TabIndex = 11;
             this.lblEmail.Text = "Email/ Username";
             // 
@@ -135,19 +139,22 @@
             // 
             this.txtPassword.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.txtPassword.Location = new System.Drawing.Point(19, 119);
+            this.txtPassword.Location = new System.Drawing.Point(21, 149);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(354, 26);
+            this.txtPassword.Size = new System.Drawing.Size(398, 30);
             this.txtPassword.TabIndex = 10;
             this.txtPassword.UseSystemPasswordChar = true;
+            this.txtPassword.TextChanged += new System.EventHandler(this.txtPassword_TextChanged);
             // 
             // txtEmail
             // 
             this.txtEmail.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.txtEmail.Location = new System.Drawing.Point(19, 53);
+            this.txtEmail.Location = new System.Drawing.Point(21, 66);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(354, 26);
+            this.txtEmail.Size = new System.Drawing.Size(398, 30);
             this.txtEmail.TabIndex = 9;
             // 
             // panel1
@@ -159,17 +166,18 @@
             this.panel1.Controls.Add(this.lblFixFinder);
             this.panel1.Controls.Add(this.pictureBox1);
             this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(836, 43);
+            this.panel1.Size = new System.Drawing.Size(940, 54);
             this.panel1.TabIndex = 10;
             // 
             // lblNz
             // 
             this.lblNz.AutoSize = true;
             this.lblNz.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNz.Location = new System.Drawing.Point(136, 17);
+            this.lblNz.Location = new System.Drawing.Point(153, 21);
             this.lblNz.Name = "lblNz";
-            this.lblNz.Size = new System.Drawing.Size(87, 16);
+            this.lblNz.Size = new System.Drawing.Size(102, 20);
             this.lblNz.TabIndex = 11;
             this.lblNz.Text = "New Zealand";
             // 
@@ -177,9 +185,9 @@
             // 
             this.lblFixFinder.AutoSize = true;
             this.lblFixFinder.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFixFinder.Location = new System.Drawing.Point(43, 14);
+            this.lblFixFinder.Location = new System.Drawing.Point(48, 18);
             this.lblFixFinder.Name = "lblFixFinder";
-            this.lblFixFinder.Size = new System.Drawing.Size(87, 20);
+            this.lblFixFinder.Size = new System.Drawing.Size(111, 25);
             this.lblFixFinder.TabIndex = 10;
             this.lblFixFinder.Text = "FixFinder";
             // 
@@ -188,20 +196,22 @@
             this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(37, 43);
+            this.pictureBox1.Size = new System.Drawing.Size(42, 54);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 9;
             this.pictureBox1.TabStop = false;
             // 
             // Login
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
-            this.ClientSize = new System.Drawing.Size(832, 453);
+            this.ClientSize = new System.Drawing.Size(936, 566);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.pnlLogin);
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "Login";
             this.Text = "Form1";
             this.pnlLogin.ResumeLayout(false);
