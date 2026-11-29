@@ -72,6 +72,12 @@
     <Compile Include="ServiceDetails.Designer.cs">
       <DependentUpon>ServiceDetails.cs</DependentUpon>
     </Compile>
+    <Compile Include="ServiceEnquiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiceEnquiry.Designer.cs">
+      <DependentUpon>ServiceEnquiry.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Home.resx">
       <DependentUpon>Home.cs</DependentUpon>
     </EmbeddedResource>
@@ -88,11 +94,14 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
-	  <EmbeddedResource Include="Registration.resx">
-		  <DependentUpon>Registration.cs</DependentUpon>
-	  </EmbeddedResource>
+    <EmbeddedResource Include="Registration.resx">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ServiceDetails.resx">
       <DependentUpon>ServiceDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceEnquiry.resx">
+      <DependentUpon>ServiceEnquiry.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -103,9 +112,6 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
-    <Content Include="users.csv">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
