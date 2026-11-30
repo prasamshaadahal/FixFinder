@@ -7,8 +7,7 @@ namespace FixFinder
     {
         private Form previousForm;       // remembers the page we came from
         private bool goingBack = false;  // true when Back is pressed
-
-        
+        private bool navigatingForward = false; // true when Continue is pressed
 
         // The form that opens this page is passed in here
         public JobDetails(Form previous)
@@ -69,6 +68,18 @@ namespace FixFinder
                             "\nTime: " + JobData.AppointmentTime,
                             "Saved");
 
+
+            if (string.IsNullOrEmpty(JobData.BookingId))
+            {
+                Random rnd = new Random();
+                JobData.BookingId = "FF-" + rnd.Next(100000, 999999);
+            }
+
+            navigatingForward = true;
+            Rash_Confirmation confirmationForm = new Rash_Confirmation(previousForm);
+            confirmationForm.Show();
+            this.Close();
+
             // Later, open your booking page like this:
             // BookingForm booking = new BookingForm();
             // booking.Show();
@@ -105,10 +116,12 @@ namespace FixFinder
         // (When Back is pressed we do not want that.)
         private void JobDetails_FormClosed(object sender, FormClosedEventArgs e)
         {
-            if (!goingBack)
+            if (!goingBack && !navigatingForward)
             {
                 Application.Exit();
             }
         }
+
+       
     }
 }
