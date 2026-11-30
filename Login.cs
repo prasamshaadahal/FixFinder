@@ -37,6 +37,7 @@ namespace FixFinder
         {
             Registration registration = new Registration();
             registration.Show();
+            this.Hide();
         }
         private void btnLogin_Click(object sender, EventArgs e)
         {
@@ -68,8 +69,6 @@ namespace FixFinder
 
                 if (found)
                 {
-                    MessageBox.Show("Welcome back!");
-
                     Home home = new Home();
                     home.Show();
                     this.Hide();

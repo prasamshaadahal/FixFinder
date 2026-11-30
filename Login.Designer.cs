@@ -39,9 +39,9 @@
             this.txtPassword = new System.Windows.Forms.TextBox();
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.lblNz = new System.Windows.Forms.Label();
             this.lblFixFinder = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.lblNz = new System.Windows.Forms.Label();
             this.pnlLogin.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -163,11 +163,21 @@
             this.panel1.Size = new System.Drawing.Size(836, 43);
             this.panel1.TabIndex = 10;
             // 
+            // lblNz
+            // 
+            this.lblNz.AutoSize = true;
+            this.lblNz.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNz.Location = new System.Drawing.Point(136, 17);
+            this.lblNz.Name = "lblNz";
+            this.lblNz.Size = new System.Drawing.Size(87, 16);
+            this.lblNz.TabIndex = 11;
+            this.lblNz.Text = "New Zealand";
+            // 
             // lblFixFinder
             // 
             this.lblFixFinder.AutoSize = true;
             this.lblFixFinder.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFixFinder.Location = new System.Drawing.Point(43, 13);
+            this.lblFixFinder.Location = new System.Drawing.Point(43, 14);
             this.lblFixFinder.Name = "lblFixFinder";
             this.lblFixFinder.Size = new System.Drawing.Size(87, 20);
             this.lblFixFinder.TabIndex = 10;
@@ -183,16 +193,6 @@
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 9;
             this.pictureBox1.TabStop = false;
-            // 
-            // lblNz
-            // 
-            this.lblNz.AutoSize = true;
-            this.lblNz.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNz.Location = new System.Drawing.Point(126, 16);
-            this.lblNz.Name = "lblNz";
-            this.lblNz.Size = new System.Drawing.Size(87, 16);
-            this.lblNz.TabIndex = 11;
-            this.lblNz.Text = "New Zealand";
             // 
             // Login
             // 
