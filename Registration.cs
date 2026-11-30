@@ -233,6 +233,7 @@ namespace FixFinder
             password = password.Replace(",", ";");
 
             // Save ONLY the email and password
+
             string line = email + "," + password;
             File.AppendAllText(filePath, line + Environment.NewLine);
         }
