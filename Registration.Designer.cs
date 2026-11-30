@@ -71,31 +71,33 @@
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.DarkCyan;
+            this.panel1.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel1.Controls.Add(this.label1);
             this.panel1.Controls.Add(this.pictureBox1);
             this.panel1.Location = new System.Drawing.Point(0, 1);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(914, 48);
+            this.panel1.Size = new System.Drawing.Size(1028, 60);
             this.panel1.TabIndex = 0;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(56, 11);
+            this.label1.Location = new System.Drawing.Point(63, 14);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(102, 25);
+            this.label1.Size = new System.Drawing.Size(124, 29);
             this.label1.TabIndex = 1;
             this.label1.Text = "FixFinder";
             // 
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(12, 4);
+            this.pictureBox1.Location = new System.Drawing.Point(14, 5);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(43, 38);
+            this.pictureBox1.Size = new System.Drawing.Size(48, 48);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
@@ -123,9 +125,10 @@
             this.panel2.Controls.Add(this.label3);
             this.panel2.Controls.Add(this.label2);
             this.panel2.Controls.Add(this.btnLogin);
-            this.panel2.Location = new System.Drawing.Point(267, 63);
+            this.panel2.Location = new System.Drawing.Point(300, 79);
+            this.panel2.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(409, 509);
+            this.panel2.Size = new System.Drawing.Size(460, 636);
             this.panel2.TabIndex = 1;
             // 
             // btnCreateAcc
@@ -133,9 +136,10 @@
             this.btnCreateAcc.BackColor = System.Drawing.Color.DarkCyan;
             this.btnCreateAcc.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCreateAcc.ForeColor = System.Drawing.Color.White;
-            this.btnCreateAcc.Location = new System.Drawing.Point(4, 423);
+            this.btnCreateAcc.Location = new System.Drawing.Point(4, 529);
+            this.btnCreateAcc.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.btnCreateAcc.Name = "btnCreateAcc";
-            this.btnCreateAcc.Size = new System.Drawing.Size(398, 38);
+            this.btnCreateAcc.Size = new System.Drawing.Size(448, 48);
             this.btnCreateAcc.TabIndex = 18;
             this.btnCreateAcc.Text = "Create Account";
             this.btnCreateAcc.UseVisualStyleBackColor = false;
@@ -148,18 +152,19 @@
             this.panel5.Controls.Add(this.Trade);
             this.panel5.Controls.Add(this.label14);
             this.panel5.Controls.Add(this.label13);
-            this.panel5.Location = new System.Drawing.Point(3, 325);
+            this.panel5.Location = new System.Drawing.Point(3, 406);
+            this.panel5.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(400, 93);
+            this.panel5.Size = new System.Drawing.Size(450, 116);
             this.panel5.TabIndex = 10;
             // 
             // label15
             // 
             this.label15.AutoSize = true;
             this.label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 6F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label15.Location = new System.Drawing.Point(0, 55);
+            this.label15.Location = new System.Drawing.Point(0, 69);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(394, 26);
+            this.label15.Size = new System.Drawing.Size(468, 30);
             this.label15.TabIndex = 12;
             this.label15.Text = "Plumbing-Electrical-Gardening-Painting-Handyman. This field appears when Service\r" +
     "\nProvider is selected; customers skip it. All other fields are shared by both ro" +
@@ -168,18 +173,19 @@
             // Trade
             // 
             this.Trade.FormattingEnabled = true;
-            this.Trade.Location = new System.Drawing.Point(2, 28);
+            this.Trade.Location = new System.Drawing.Point(2, 35);
+            this.Trade.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Trade.Name = "Trade";
-            this.Trade.Size = new System.Drawing.Size(393, 24);
+            this.Trade.Size = new System.Drawing.Size(442, 28);
             this.Trade.TabIndex = 18;
             // 
             // label14
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 4.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(6, 3);
+            this.label14.Location = new System.Drawing.Point(7, 4);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(225, 9);
+            this.label14.Size = new System.Drawing.Size(298, 13);
             this.label14.TabIndex = 11;
             this.label14.Text = "SERVICE PROVIDER ONLY. CONDITIONAL FIELD PREVIEW";
             // 
@@ -187,9 +193,9 @@
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.Location = new System.Drawing.Point(4, 12);
+            this.label13.Location = new System.Drawing.Point(4, 15);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(262, 13);
+            this.label13.Size = new System.Drawing.Size(299, 15);
             this.label13.TabIndex = 10;
             this.label13.Text = "Main Trade * (Requiared for Service provider)";
             // 
@@ -197,9 +203,9 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(5, 156);
+            this.label7.Location = new System.Drawing.Point(6, 195);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(84, 16);
+            this.label7.Size = new System.Drawing.Size(99, 20);
             this.label7.TabIndex = 10;
             this.label7.Text = "Full name *";
             // 
@@ -207,9 +213,9 @@
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.Location = new System.Drawing.Point(209, 257);
+            this.label12.Location = new System.Drawing.Point(235, 321);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(140, 16);
+            this.label12.Size = new System.Drawing.Size(164, 20);
             this.label12.TabIndex = 17;
             this.label12.Text = "Confirm password *";
             // 
@@ -217,9 +223,9 @@
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(4, 260);
+            this.label11.Location = new System.Drawing.Point(4, 325);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(85, 16);
+            this.label11.Size = new System.Drawing.Size(98, 20);
             this.label11.TabIndex = 16;
             this.label11.Text = "Password *";
             // 
@@ -227,9 +233,9 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(209, 209);
+            this.label10.Location = new System.Drawing.Point(235, 261);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(66, 16);
+            this.label10.Size = new System.Drawing.Size(79, 20);
             this.label10.TabIndex = 15;
             this.label10.Text = "Suburb *";
             // 
@@ -237,68 +243,74 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(209, 156);
+            this.label8.Location = new System.Drawing.Point(235, 195);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(117, 16);
+            this.label8.Size = new System.Drawing.Size(134, 20);
             this.label8.TabIndex = 11;
             this.label8.Text = "Email address *";
             // 
             // cmboSuburb
             // 
             this.cmboSuburb.FormattingEnabled = true;
-            this.cmboSuburb.Location = new System.Drawing.Point(205, 228);
+            this.cmboSuburb.Location = new System.Drawing.Point(231, 285);
+            this.cmboSuburb.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.cmboSuburb.Name = "cmboSuburb";
-            this.cmboSuburb.Size = new System.Drawing.Size(196, 24);
+            this.cmboSuburb.Size = new System.Drawing.Size(220, 28);
             this.cmboSuburb.TabIndex = 14;
             // 
             // label9
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(5, 209);
+            this.label9.Location = new System.Drawing.Point(6, 261);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(116, 16);
+            this.label9.Size = new System.Drawing.Size(137, 20);
             this.label9.TabIndex = 12;
             this.label9.Text = "Phone number *";
             // 
             // txtPhone
             // 
-            this.txtPhone.Location = new System.Drawing.Point(4, 228);
+            this.txtPhone.Location = new System.Drawing.Point(4, 285);
+            this.txtPhone.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtPhone.Multiline = true;
             this.txtPhone.Name = "txtPhone";
-            this.txtPhone.Size = new System.Drawing.Size(195, 30);
+            this.txtPhone.Size = new System.Drawing.Size(219, 36);
             this.txtPhone.TabIndex = 13;
             // 
             // txtEmail
             // 
-            this.txtEmail.Location = new System.Drawing.Point(205, 175);
+            this.txtEmail.Location = new System.Drawing.Point(231, 219);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtEmail.Multiline = true;
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(196, 31);
+            this.txtEmail.Size = new System.Drawing.Size(220, 38);
             this.txtEmail.TabIndex = 12;
             // 
             // txtConfirmPass
             // 
-            this.txtConfirmPass.Location = new System.Drawing.Point(205, 279);
+            this.txtConfirmPass.Location = new System.Drawing.Point(231, 349);
+            this.txtConfirmPass.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtConfirmPass.Multiline = true;
             this.txtConfirmPass.Name = "txtConfirmPass";
-            this.txtConfirmPass.Size = new System.Drawing.Size(196, 33);
+            this.txtConfirmPass.Size = new System.Drawing.Size(220, 40);
             this.txtConfirmPass.TabIndex = 11;
             // 
             // txtPassword
             // 
-            this.txtPassword.Location = new System.Drawing.Point(2, 279);
+            this.txtPassword.Location = new System.Drawing.Point(2, 349);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtPassword.Multiline = true;
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(195, 33);
+            this.txtPassword.Size = new System.Drawing.Size(219, 40);
             this.txtPassword.TabIndex = 10;
             // 
             // txtName
             // 
-            this.txtName.Location = new System.Drawing.Point(4, 175);
+            this.txtName.Location = new System.Drawing.Point(4, 219);
+            this.txtName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtName.Multiline = true;
             this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(195, 31);
+            this.txtName.Size = new System.Drawing.Size(219, 38);
             this.txtName.TabIndex = 9;
             // 
             // panel4
@@ -306,18 +318,19 @@
             this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel4.Controls.Add(this.label6);
             this.panel4.Controls.Add(this.ServiceProvider);
-            this.panel4.Location = new System.Drawing.Point(206, 74);
+            this.panel4.Location = new System.Drawing.Point(232, 92);
+            this.panel4.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(196, 72);
+            this.panel4.Size = new System.Drawing.Size(220, 90);
             this.panel4.TabIndex = 8;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 6F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(3, 36);
+            this.label6.Location = new System.Drawing.Point(3, 45);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(176, 26);
+            this.label6.Size = new System.Drawing.Size(203, 30);
             this.label6.TabIndex = 9;
             this.label6.Text = "List services, set hourly or job-based\r\nprices and post available slots.";
             // 
@@ -325,9 +338,10 @@
             // 
             this.ServiceProvider.AutoSize = true;
             this.ServiceProvider.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ServiceProvider.Location = new System.Drawing.Point(5, 4);
+            this.ServiceProvider.Location = new System.Drawing.Point(6, 5);
+            this.ServiceProvider.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.ServiceProvider.Name = "ServiceProvider";
-            this.ServiceProvider.Size = new System.Drawing.Size(144, 20);
+            this.ServiceProvider.Size = new System.Drawing.Size(163, 24);
             this.ServiceProvider.TabIndex = 2;
             this.ServiceProvider.TabStop = true;
             this.ServiceProvider.Text = "Service Provider";
@@ -339,17 +353,18 @@
             this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel3.Controls.Add(this.label5);
             this.panel3.Controls.Add(this.Customer);
-            this.panel3.Location = new System.Drawing.Point(4, 74);
+            this.panel3.Location = new System.Drawing.Point(4, 92);
+            this.panel3.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(196, 72);
+            this.panel3.Size = new System.Drawing.Size(220, 90);
             this.panel3.TabIndex = 7;
             // 
             // label5
             // 
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 6F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(3, 36);
+            this.label5.Location = new System.Drawing.Point(3, 45);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(183, 30);
+            this.label5.Size = new System.Drawing.Size(206, 38);
             this.label5.TabIndex = 0;
             this.label5.Text = "Find, compare, book and pay for local maintenance services.";
             // 
@@ -357,9 +372,10 @@
             // 
             this.Customer.AutoSize = true;
             this.Customer.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Customer.Location = new System.Drawing.Point(6, 4);
+            this.Customer.Location = new System.Drawing.Point(7, 5);
+            this.Customer.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Customer.Name = "Customer";
-            this.Customer.Size = new System.Drawing.Size(189, 20);
+            this.Customer.Size = new System.Drawing.Size(223, 24);
             this.Customer.TabIndex = 7;
             this.Customer.TabStop = true;
             this.Customer.Text = "Customer (Homeowner)";
@@ -370,9 +386,9 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(1, 56);
+            this.label4.Location = new System.Drawing.Point(1, 70);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(51, 13);
+            this.label4.Size = new System.Drawing.Size(57, 15);
             this.label4.TabIndex = 6;
             this.label4.Text = "I am a *";
             // 
@@ -380,9 +396,9 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 6F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(3, 38);
+            this.label3.Location = new System.Drawing.Point(3, 48);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(236, 13);
+            this.label3.Size = new System.Drawing.Size(276, 15);
             this.label3.TabIndex = 5;
             this.label3.Text = "Choose your role. All fields marked * are required.";
             // 
@@ -390,9 +406,9 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(66, 3);
+            this.label2.Location = new System.Drawing.Point(74, 4);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(265, 20);
+            this.label2.Size = new System.Drawing.Size(333, 25);
             this.label2.TabIndex = 4;
             this.label2.Text = "Create your FixFinder Account";
             // 
@@ -400,9 +416,10 @@
             // 
             this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLogin.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnLogin.Location = new System.Drawing.Point(5, 464);
+            this.btnLogin.Location = new System.Drawing.Point(6, 580);
+            this.btnLogin.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(396, 40);
+            this.btnLogin.Size = new System.Drawing.Size(446, 50);
             this.btnLogin.TabIndex = 2;
             this.btnLogin.Text = "Login";
             this.btnLogin.UseVisualStyleBackColor = true;
@@ -410,11 +427,12 @@
             // 
             // Registration
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(914, 584);
+            this.ClientSize = new System.Drawing.Size(1028, 730);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "Registration";
             this.Text = "Registration";
             this.Load += new System.EventHandler(this.Registration_Load);
