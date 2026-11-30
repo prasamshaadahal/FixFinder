@@ -61,12 +61,7 @@ namespace FixFinder
             this.Hide();   // hide this page (do not close it, so Back can bring it back)
         }
 
-        private void ServiceDetails_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void button1_Click_1(object sender, EventArgs e)
+        private void btnBooking_Click(object sender, EventArgs e)
         {
             JobDetails job = new JobDetails(this);
             job.Show();
