@@ -61,7 +61,6 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnLogin = new System.Windows.Forms.Button();
-            this.panel6 = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel2.SuspendLayout();
@@ -72,7 +71,7 @@
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.Goldenrod;
+            this.panel1.BackColor = System.Drawing.Color.DarkCyan;
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel1.Controls.Add(this.label1);
             this.panel1.Controls.Add(this.pictureBox1);
@@ -125,7 +124,7 @@
             this.panel2.Controls.Add(this.label3);
             this.panel2.Controls.Add(this.label2);
             this.panel2.Controls.Add(this.btnLogin);
-            this.panel2.Location = new System.Drawing.Point(484, 63);
+            this.panel2.Location = new System.Drawing.Point(267, 63);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(409, 509);
             this.panel2.TabIndex = 1;
@@ -417,20 +416,11 @@
             this.btnLogin.UseVisualStyleBackColor = true;
             this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
             // 
-            // panel6
-            // 
-            this.panel6.BackColor = System.Drawing.Color.DarkCyan;
-            this.panel6.Location = new System.Drawing.Point(0, 50);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(380, 535);
-            this.panel6.TabIndex = 2;
-            // 
             // Registration
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(914, 584);
-            this.Controls.Add(this.panel6);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Name = "Registration";
@@ -485,6 +475,5 @@
         private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Button btnCreateAcc;
         private System.Windows.Forms.Button btnLogin;
-        private System.Windows.Forms.Panel panel6;
     }
 }
