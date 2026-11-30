@@ -87,48 +87,53 @@
             // 
             // pictureBox2
             // 
+            this.pictureBox2.BackgroundImage = global::FixFinder.Properties.Resources.Plumber;
+            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox2.Cursor = System.Windows.Forms.Cursors.Arrow;
+            this.pictureBox2.Image = global::FixFinder.Properties.Resources.Plumber;
             this.pictureBox2.Location = new System.Drawing.Point(28, 19);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(123, 127);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 4;
             this.pictureBox2.TabStop = false;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(20, 254);
+            this.label6.Location = new System.Drawing.Point(18, 250);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(44, 16);
+            this.label6.Size = new System.Drawing.Size(156, 16);
             this.label6.TabIndex = 3;
-            this.label6.Text = "label6";
+            this.label6.Text = "Auckland CBD, Auckland";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Location = new System.Drawing.Point(20, 223);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(44, 16);
+            this.label5.Size = new System.Drawing.Size(98, 16);
             this.label5.TabIndex = 2;
-            this.label5.Text = "label5";
+            this.label5.Text = "+641234567890";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(20, 191);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(44, 16);
+            this.label4.Size = new System.Drawing.Size(135, 16);
             this.label4.TabIndex = 1;
-            this.label4.Text = "label4";
+            this.label4.Text = "dave123@gmail.com";
             // 
             // lblProviderName
             // 
             this.lblProviderName.AutoSize = true;
             this.lblProviderName.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblProviderName.Location = new System.Drawing.Point(32, 152);
+            this.lblProviderName.Location = new System.Drawing.Point(17, 149);
             this.lblProviderName.Name = "lblProviderName";
-            this.lblProviderName.Size = new System.Drawing.Size(117, 20);
+            this.lblProviderName.Size = new System.Drawing.Size(150, 20);
             this.lblProviderName.TabIndex = 0;
-            this.lblProviderName.Text = "John the don";
+            this.lblProviderName.Text = "Dave\'s Plumbing";
             // 
             // lblName
             // 

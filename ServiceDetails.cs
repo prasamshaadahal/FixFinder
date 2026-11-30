@@ -63,9 +63,5 @@ namespace FixFinder
             // booking.Show();
         }
 
-        private void ServiceDetails_Load(object sender, EventArgs e)
-        {
-
-        }
     }
 }

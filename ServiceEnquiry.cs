@@ -83,6 +83,11 @@ namespace FixFinder
 
             MessageBox.Show("Your enquiry has been submitted successfully.",
                 "Success", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+
+            ServiceDetails serviceDetails = new ServiceDetails();
+            serviceDetails.Show();
+            this.Hide();
+
         }
 
         // Clear all fields

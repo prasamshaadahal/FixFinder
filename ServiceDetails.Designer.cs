@@ -436,7 +436,6 @@
             this.Controls.Add(this.label1);
             this.Name = "ServiceDetails";
             this.Text = "ServiceDetails";
-            this.Load += new System.EventHandler(this.ServiceDetails_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
