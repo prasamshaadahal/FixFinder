@@ -19,9 +19,7 @@ namespace FixFinder
         {
             InitializeComponent();
 
-            this.Load += Rash_Confirmation_Load;
-            this.FormClosed += Rash_Confirmation_FormClosed;
-            btnBack.Click += btnBack_Click; // Update button Name if different
+           
 
         }
 
@@ -40,7 +38,7 @@ namespace FixFinder
             label9.Text = JobData.ProviderName;
             label10.Text = JobData.AppointmentTime;
             label11.Text = JobData.ServiceAddress;
-            label12.Text = PaymentData.ServiceCost.ToString("C");
+            label12.Text = PaymentData.Total.ToString("C");
 
         }
 
