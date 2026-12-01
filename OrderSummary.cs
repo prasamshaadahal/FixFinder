@@ -70,7 +70,9 @@ namespace FixFinder
             {
                 MessageBox.Show("Mock payment completed!");
             }
-            //Added a comment
+            Rash_Confirmation confirmation = new Rash_Confirmation();
+            confirmation.Show();
+            this.Hide();
         }
     }
 }

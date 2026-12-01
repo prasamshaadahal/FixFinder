@@ -16,7 +16,7 @@ namespace FixFinder
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new OrderSummary());
+            Application.Run(new Login());
         }
     }
 }

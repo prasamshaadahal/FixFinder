@@ -15,10 +15,9 @@ namespace FixFinder
         private Form homeForm;
         private bool returningHome = false;
 
-        public Rash_Confirmation(Form home)
+        public Rash_Confirmation()
         {
             InitializeComponent();
-            homeForm = home;
 
             this.Load += Rash_Confirmation_Load;
             this.FormClosed += Rash_Confirmation_FormClosed;
@@ -30,15 +29,9 @@ namespace FixFinder
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            returningHome = true;
-
-            if (homeForm != null && !homeForm.IsDisposed)
-            {
-                homeForm.Show();
-            }
-
-            this.Close();
-
+            Home home = new Home();
+            home.Show();
+            this.Hide();
         }
 
         private void Rash_Confirmation_Load(object sender, EventArgs e)
@@ -47,6 +40,7 @@ namespace FixFinder
             label9.Text = JobData.ProviderName;
             label10.Text = JobData.AppointmentTime;
             label11.Text = JobData.ServiceAddress;
+            label12.Text = PaymentData.ServiceCost.ToString("C");
 
         }
 

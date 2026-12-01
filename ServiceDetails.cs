@@ -56,10 +56,16 @@ namespace FixFinder
             // Save the chosen time so JobDetails can tick it automatically
             JobData.AppointmentTime = listBox1.Items[0].ToString();
 
-            JobDetails job = new JobDetails(this);  // "this" = ServiceDetails
+            JobDetails job = new JobDetails();
             job.Show();
             this.Hide();   // hide this page (do not close it, so Back can bring it back)
         }
 
+        private void btnServiceEnquiry_Click(object sender, EventArgs e)
+        {
+            ServiceEnquiry enquiryForm = new ServiceEnquiry();
+            enquiryForm.Show();
+            this.Hide();
+        }
     }
 }

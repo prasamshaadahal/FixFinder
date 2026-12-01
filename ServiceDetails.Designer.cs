@@ -53,7 +53,7 @@
             this.label14 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnProceedBooking = new System.Windows.Forms.Button();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.radioButton3 = new System.Windows.Forms.RadioButton();
             this.radioButton2 = new System.Windows.Forms.RadioButton();
@@ -62,6 +62,7 @@
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.label21 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.btnServiceEnquiry = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox2.SuspendLayout();
@@ -317,7 +318,7 @@
             // groupBox4
             // 
             this.groupBox4.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.groupBox4.Controls.Add(this.button1);
+            this.groupBox4.Controls.Add(this.btnProceedBooking);
             this.groupBox4.Controls.Add(this.listBox1);
             this.groupBox4.Controls.Add(this.radioButton3);
             this.groupBox4.Controls.Add(this.radioButton2);
@@ -329,17 +330,17 @@
             this.groupBox4.TabIndex = 5;
             this.groupBox4.TabStop = false;
             // 
-            // button1
+            // btnProceedBooking
             // 
-            this.button1.BackColor = System.Drawing.Color.DarkCyan;
-            this.button1.Font = new System.Drawing.Font("Microsoft YaHei", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(26, 218);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(245, 38);
-            this.button1.TabIndex = 5;
-            this.button1.Text = "Proceed to Booking";
-            this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += new System.EventHandler(this.button1_Click_1);
+            this.btnProceedBooking.BackColor = System.Drawing.Color.DarkCyan;
+            this.btnProceedBooking.Font = new System.Drawing.Font("Microsoft YaHei", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnProceedBooking.Location = new System.Drawing.Point(26, 218);
+            this.btnProceedBooking.Name = "btnProceedBooking";
+            this.btnProceedBooking.Size = new System.Drawing.Size(245, 38);
+            this.btnProceedBooking.TabIndex = 5;
+            this.btnProceedBooking.Text = "Proceed to Booking";
+            this.btnProceedBooking.UseVisualStyleBackColor = false;
+            this.btnProceedBooking.Click += new System.EventHandler(this.button1_Click);
             // 
             // listBox1
             // 
@@ -423,11 +424,24 @@
             this.panel1.Size = new System.Drawing.Size(820, 51);
             this.panel1.TabIndex = 9;
             // 
+            // btnServiceEnquiry
+            // 
+            this.btnServiceEnquiry.BackColor = System.Drawing.SystemColors.ActiveBorder;
+            this.btnServiceEnquiry.Font = new System.Drawing.Font("Microsoft YaHei", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnServiceEnquiry.Location = new System.Drawing.Point(560, 435);
+            this.btnServiceEnquiry.Name = "btnServiceEnquiry";
+            this.btnServiceEnquiry.Size = new System.Drawing.Size(245, 38);
+            this.btnServiceEnquiry.TabIndex = 6;
+            this.btnServiceEnquiry.Text = "Send an enquiry";
+            this.btnServiceEnquiry.UseVisualStyleBackColor = false;
+            this.btnServiceEnquiry.Click += new System.EventHandler(this.btnServiceEnquiry_Click);
+            // 
             // ServiceDetails
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(867, 624);
+            this.Controls.Add(this.btnServiceEnquiry);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.groupBox4);
             this.Controls.Add(this.groupBox3);
@@ -487,7 +501,8 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.Label label21;
         private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnProceedBooking;
         private System.Windows.Forms.ListBox listBox1;
+        private System.Windows.Forms.Button btnServiceEnquiry;
     }
 }
